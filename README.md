@@ -1,7 +1,7 @@
 # Jude David
 
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Jude David - AI and Computer Vision" />
+  <img src="assets/download.svg" width="100%" alt="Jude David - AI and Computer Vision" />
 </p>
 
 <p align="center">
