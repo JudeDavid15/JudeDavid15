@@ -1,0 +1,31 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"></stop>
+      <stop offset="100%" stop-color="#EAF0FA"></stop>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D9273F"></stop>
+      <stop offset="100%" stop-color="#2563EB"></stop>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"></rect>
+  <g stroke="#1D3557" stroke-opacity=".13" stroke-width="1.4" fill="none">
+    <path d="M850 0 L1200 300 M950 0 L1200 215 M1050 0 L1200 115 M750 0 L1200 300"></path>
+    <path d="M850 0 L850 300 M950 0 L950 300 M1050 0 L1050 300 M1150 0 L1150 300"></path>
+    <path d="M850 60 Q1000 100 1200 60 M850 130 Q1000 170 1200 130 M850 200 Q1000 240 1200 200 M850 270 Q1000 310 1200 270"></path>
+  </g>
+  <path d="M0 284 H1200" stroke="url(#accent)" stroke-width="5"></path>
+  <rect x="72" y="65" width="7" height="132" rx="3" fill="#E63946"></rect>
+  <text x="105" y="118" font-family="Arial,sans-serif" font-size="43" font-weight="700" fill="#10213B" letter-spacing="2">JUDE DAVID</text>
+  <text x="107" y="158" font-family="Arial,sans-serif" font-size="19" font-weight="600" fill="#2563EB" letter-spacing="3">COMPUTER VISION  /  AI &amp; ML</text>
+  <text x="107" y="201" font-family="Arial,sans-serif" font-size="15" fill="#52647D">Building intelligent systems. Measuring what actually works.</text>
+  <circle cx="109" cy="239" r="4" fill="#E63946"></circle>
+  <text x="123" y="244" font-family="Arial,sans-serif" font-size="12" fill="#52647D" letter-spacing="2">ENGINEER  •  EXPERIMENT  •  DEPLOY</text>
+  <g fill="none" stroke="#2563EB" stroke-width="2">
+    <circle cx="1050" cy="145" r="52" stroke-opacity=".7"></circle>
+    <circle cx="1050" cy="145" r="37" stroke-opacity=".4"></circle>
+  </g>
+  <circle cx="1050" cy="145" r="8" fill="#E63946"></circle>
+</svg>
